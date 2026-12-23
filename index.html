@@ -3,51 +3,313 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>دُرجك | تطبيق إدارة المحل</title>
-  <meta name="description" content="دُرجك: تطبيق على الموبايل لإدارة أي محل. البيع والمخزون والعملاء والموردين والخزينة، من غير إنترنت.">
+  <title>دُرجك | حسابات محلك كلها في موبايلك</title>
+  <meta name="description" content="دُرجك تطبيق أندرويد لإدارة أي محل: البيع والفواتير والمخزون والعملاء والموردين والخزينة والتقارير، من غير إنترنت ومن غير اشتراك شهري. جرّبه 14 يوم ببلاش.">
+  <meta name="theme-color" content="#00695c">
+  <meta property="og:title" content="دُرجك | حسابات محلك كلها في موبايلك">
+  <meta property="og:description" content="تطبيق أندرويد لإدارة أي محل، من غير إنترنت ومن غير اشتراك شهري. جرّبه 14 يوم ببلاش.">
+  <meta property="og:image" content="https://dorgak.com/img/home.webp">
+  <meta property="og:url" content="https://dorgak.com/">
+  <meta property="og:locale" content="ar_EG">
   <link rel="icon" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.41 1.3-1.95 1.36-.5.06-1.13.08-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.58-.36.77-.36l.55.01c.18.01.42-.07.65.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.2-.14.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.2.72-.85.92-1.14.19-.29.38-.24.65-.14.26.09 1.69.8 1.98.94.29.15.48.22.55.34.07.13.07.71-.17 1.4Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="#34a853" d="M3.6 2.2 13.9 12 3.6 21.8a1.6 1.6 0 0 1-.6-1.3V3.5c0-.5.2-1 .6-1.3Z"/><path fill="#fbbc04" d="m17.4 8.6-3.5 3.4 3.5 3.4 3.9-2.2c1-.6 1-2 0-2.5l-3.9-2.1Z"/><path fill="#ea4335" d="M3.6 21.8 13.9 12l3.5 3.4L5.4 22.2c-.7.4-1.4.2-1.8-.4Z"/><path fill="#4285f4" d="M3.6 2.2c.4-.6 1.1-.8 1.8-.4l12 6.8-3.5 3.4L3.6 2.2Z"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.8-1.7 0-3.2 1-4.1 2.5-1.8 3-.5 7.5 1.2 10 .8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-.9-2.3-3.7ZM14 5.3c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.5 2.8-1.3Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-wifi-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M2 8.82a15 15 0 0 1 4.17-2.65M10.66 5c4.01-.36 8.14.9 11.34 3.76M16.85 11.25a10 10 0 0 1 2.22 1.68M5 13a10 10 0 0 1 5.24-2.76M12 20h.01"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-lang" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></symbol>
+  <symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 6.6 16 3a4 4 0 0 1-8 0L3.6 6.6a1 1 0 0 0-.2 1.3l1.6 2.6a1 1 0 0 0 1.3.4L8 10v10a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V10l1.7.9a1 1 0 0 0 1.3-.4l1.6-2.6a1 1 0 0 0-.2-1.3Z"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6M15 2v6M6 8h12v3a6 6 0 0 1-12 0zM12 17v5"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5M3 12h18"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM5 13v8h14v-8M10 21v-5h4v5"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="icon.png" alt="">دُرجك</a>
+    <nav aria-label="أقسام الصفحة">
+      <a href="#features">المميزات</a>
+      <a href="#types">لأي محل</a>
+      <a href="#price">السعر</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://wa.me/201036861414?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AF%D9%8F%D8%B1%D8%AC%D9%83"><svg><use href="#i-wa"/></svg><span>كلّمنا</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
     <div class="wrap">
-      <img src="icon.png" alt="أيقونة دُرجك">
       <div>
-        <h1>دُرجك</h1>
-        <p>حسابات محلك كلها على موبايلك</p>
+        <span class="eyebrow">تطبيق لأصحاب المحلات على أندرويد وآيفون</span>
+        <h1>حسابات محلك كلها<br><em>في موبايلك</em></h1>
+        <p class="lead">بيع وفواتير ومخزون وعملاء وموردين وخزينة، في تطبيق واحد بالعربي. شغال من غير إنترنت، وبتدفع مرة واحدة من غير اشتراك شهري.</p>
+          <div class="stores">
+            <span class="store" title="قريباً"><svg><use href="#i-play"/></svg><span><small>قريباً على</small><b>Google Play</b></span></span>
+            <span class="store" title="قريباً"><svg><use href="#i-apple"/></svg><span><small>قريباً على</small><b>App Store</b></span></span>
+          </div>
+        <div class="cta-row">
+          <a class="btn btn-ghost" href="#features">شوف بيعمل إيه</a>
+          <a class="btn btn-ghost" href="https://wa.me/201036861414?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AF%D9%8F%D8%B1%D8%AC%D9%83"><svg><use href="#i-wa"/></svg>عندك سؤال؟ كلّمنا</a>
+        </div>
+        <div class="hero-note">
+          <span><svg><use href="#i-check"/></svg>جرّبه 14 يوم ببلاش</span>
+          <span><svg><use href="#i-check"/></svg>من غير بطاقة دفع</span>
+          <span><svg><use href="#i-check"/></svg>من Google Play وApp Store</span>
+        </div>
+      </div>
+      <div class="phones" aria-hidden="true">
+        <div class="phone p2"><img src="img/sell.webp" alt=""></div>
+        <div class="phone p1"><img src="img/home.webp" alt="الشاشة الرئيسية لتطبيق دُرجك"></div>
       </div>
     </div>
-  </header>
-  <nav>
+  </section>
+
+  <div class="promises">
     <div class="wrap">
-      <a href="index.html">الرئيسية</a>
+      <div class="promise"><span class="ic"><svg><use href="#i-wifi-off"/></svg></span><div><b>من غير إنترنت</b><small>الشغل اليومي كله أوفلاين</small></div></div>
+      <div class="promise"><span class="ic"><svg><use href="#i-coin"/></svg></span><div><b>دفعة واحدة</b><small>مفيش اشتراك شهري ولا سنوي</small></div></div>
+      <div class="promise"><span class="ic"><svg><use href="#i-lock"/></svg></span><div><b>بياناتك عندك</b><small>على موبايلك، مش على سيرفر حد</small></div></div>
+      <div class="promise"><span class="ic"><svg><use href="#i-lang"/></svg></span><div><b>عربي بالكامل</b><small>وبالجنيه المصري</small></div></div>
+    </div>
+  </div>
+
+  <section class="block" id="features">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">المميزات</span>
+        <h2>كل اللي محلك محتاجه، من غير تعقيد</h2>
+        <p>اتعمل لصاحب المحل اللي عايز يعرف بيبيع كام وكسب كام وفلوسه فين، من غير ما يبقى محاسب.</p>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">البيع</span>
+          <h3>فاتورة في ثواني، بالباركود أو بالاسم</h3>
+          <p>صوّر الباركود بكاميرا الموبايل أو اختار الصنف من القايمة، والإجمالي بيتحسب لوحده.</p>
+          <ul class="ticks">
+            <li>كاش أو آجل، وخصم على الفاتورة أو تعديل السعر</li>
+            <li>كاش وإنستاباي ومحافظ الموبايل والكارت وفوري، أو تقسّم الدفع</li>
+            <li>بالقطعة أو بالكرتونة أو بالوزن (ربع كيلو مثلاً)</li>
+            <li>مرتجع بيرجع للمخزن لوحده</li>
+          </ul>
+        </div>
+        <div class="shot"><div class="phone"><img src="img/sell.webp" alt="شاشة فاتورة البيع" loading="lazy"></div></div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">الفواتير</span>
+          <h3>ابعت الفاتورة على واتساب أو اطبعها</h3>
+          <p>كل فاتورة بتتحفظ بتفاصيلها، حتى لو العميل مالوش اسم، وتقدر ترجعلها في أي وقت.</p>
+          <ul class="ticks">
+            <li>فاتورة PDF باسم محلك تتبعت للعميل على واتساب</li>
+            <li>طباعة على طابعة حرارية بالبلوتوث، مقاس 58 أو 80 مم</li>
+            <li>دوّر برقم الفاتورة أو اسم العميل أو بالتاريخ</li>
+            <li>الآجل بيتسجّل على العميل، وتعرف الباقي عليه</li>
+          </ul>
+        </div>
+        <div class="shot"><div class="phone"><img src="img/invoice.webp" alt="تفاصيل فاتورة بيع" loading="lazy"></div></div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">المخزن</span>
+          <h3>تعرف عندك إيه وإيه اللي قرب يخلص</h3>
+          <p>الكميات بتتظبط لوحدها مع كل بيع وشراء، والتطبيق بينبّهك قبل ما الصنف يخلص.</p>
+          <ul class="ticks">
+            <li>فلتر للنواقص، وفلتر للي صلاحيته قرّبت تخلص</li>
+            <li>سعر قطاعي ونص جملة وجملة، ووحدة كبيرة زي الكرتونة</li>
+            <li>الموبايلات والأجهزة بالسيريال أو الـIMEI، كل قطعة لوحدها</li>
+            <li>طباعة ستيكر باركود للصنف اللي مالوش باركود</li>
+          </ul>
+        </div>
+        <div class="shot"><div class="phone"><img src="img/inventory.webp" alt="شاشة المخزن" loading="lazy"></div></div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">الخزينة</span>
+          <h3>تعرف الدُرج فيه كام، وتقفّل يومك صح</h3>
+          <p>التطبيق بيحسب المفروض يكون في الدُرج كام، وفي آخر اليوم تعدّ وهو يقولك فيه زيادة ولا عجز.</p>
+          <ul class="ticks">
+            <li>الكاش لوحده، والإنستاباي والمحافظ لوحدهم</li>
+            <li>إضافة وسحب فلوس بسبب مكتوب</li>
+            <li>تقرير تقفيل اليوم يتبعت على واتساب</li>
+            <li>دوس على أي حركة بيع يفتحلك فاتورتها</li>
+          </ul>
+        </div>
+        <div class="shot"><div class="phone"><img src="img/treasury.webp" alt="شاشة الخزينة" loading="lazy"></div></div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">الحسابات والتقارير</span>
+          <h3>مكسبك الحقيقي، باليوم والشهر والسنة</h3>
+          <p>المبيعات والأرباح والمصروفات، والأصناف الأكتر والأقل مبيعاً، في شاشة واحدة.</p>
+          <ul class="ticks">
+            <li>20 تقرير: مبيعات وأرباح وعملاء وموردين ومخزن وخزينة</li>
+            <li>كشف حساب لكل عميل ولكل مورد</li>
+            <li>كل تقرير يطلع Excel أو PDF</li>
+            <li>اختار أي فترة: اليوم، امبارح، الشهر، أو من تاريخ لتاريخ</li>
+          </ul>
+        </div>
+        <div class="shot pair">
+          <div class="phone"><img src="img/reports.webp" alt="قايمة التقارير" loading="lazy"></div>
+          <div class="phone"><img src="img/top.webp" alt="الأصناف الأكثر مبيعاً" loading="lazy"></div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <span class="tag">العملاء والموردين</span>
+          <h3>مين عليه فلوس، ومين ليه فلوس</h3>
+          <p>كل عميل وكل مورد ليه حساب بيتحدّث لوحده مع كل فاتورة ودفعة.</p>
+          <ul class="ticks">
+            <li>إجمالي الفلوس اللي برّه عند العملاء في سطر واحد</li>
+            <li>الدفعة بتتخصم من أقدم فاتورة الأول</li>
+            <li>تحت كل فاتورة الأصناف اللي اشتراها العميل</li>
+            <li>كشف حساب لأي عميل أو مورد، يطلع PDF أو Excel</li>
+          </ul>
+        </div>
+        <div class="shot"><div class="phone"><img src="img/customers.webp" alt="شاشة العملاء" loading="lazy"></div></div>
+      </div>
+
+      <div class="types trio">
+        <div class="type"><span class="ic c6"><svg><use href="#i-lock"/></svg></span><h3>البائع ما يشوفش المكسب</h3><p>رقم سري لصاحب المحل ورقم للبائع. البائع بيشوف البيع والمخزن والعملاء بس، من غير التكلفة والأرباح.</p></div>
+        <div class="type"><span class="ic c1"><svg><use href="#i-phone"/></svg></span><h3>بصمة وقفل تلقائي</h3><p>تفتح بالبصمة، والتطبيق بيقفل لوحده لو اتساب مفتوح.</p></div>
+        <div class="type"><span class="ic c4"><svg><use href="#i-wa"/></svg></span><h3>نسخة احتياطية كل يوم</h3><p>وتبعت نسخة لنفسك على واتساب، وتسترجع كل حاجة على أي موبايل جديد.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block tint" id="types">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">لأي محل</span>
+        <h2>اختار نشاطك، والتطبيق يتظبط عليه</h2>
+        <p>أول ما تفتح التطبيق بتختار نوع محلك، والتصنيفات بتيجي جاهزة، وتقدر تغيّرها براحتك.</p>
+      </div>
+      <div class="types">
+        <div class="type"><span class="ic c6"><svg><use href="#i-cart"/></svg></span><h3>سوبر ماركت وبقالة</h3><p>الباركود، والبيع بالوزن والكرتونة، وتنبيه الصلاحية والنواقص.</p></div>
+        <div class="type"><span class="ic c1"><svg><use href="#i-phone"/></svg></span><h3>موبايلات وإكسسوارات</h3><p>كل جهاز بالـIMEI بتاعه، والإكسسوارات بالكمية.</p></div>
+        <div class="type"><span class="ic c3"><svg><use href="#i-shirt"/></svg></span><h3>ملابس وأحذية</h3><p>المقاسات والألوان بتتسجّل مرة واحدة، وكل واحد بكميته.</p></div>
+        <div class="type"><span class="ic c4"><svg><use href="#i-plug"/></svg></span><h3>أدوات كهربائية</h3><p>الأجهزة بالسيريال، والقطع الصغيرة بالكمية والكرتونة.</p></div>
+        <div class="type"><span class="ic c5"><svg><use href="#i-car"/></svg></span><h3>قطع غيار سيارات</h3><p>أصناف كتير بأسعار قطاعي وجملة، وبحث سريع بالاسم أو الكود.</p></div>
+        <div class="type"><span class="ic c2"><svg><use href="#i-store"/></svg></span><h3>أي نشاط تاني</h3><p>مكتبة، عطارة، أدوات منزلية… اعمل تصنيفاتك بنفسك.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="start">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">إزاي تبدأ</span>
+        <h2>تلات خطوات وتبدأ تبيع</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>نزّل التطبيق</h3><p>من Google Play أو App Store، زي أي تطبيق تاني.</p></div>
+        <div class="step"><h3>اكتب اسم محلك</h3><p>اختار نوع النشاط، وحط رقم سري لصاحب المحل.</p></div>
+        <div class="step"><h3>ضيف أصنافك وابدأ</h3><p>بالباركود أو بالاسم، وكل حاجة بعد كده بتتحسب لوحدها.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block tint" id="price">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">السعر</span>
+        <h2>سعر واحد، وتدفعه مرة واحدة</h2>
+        <p>جرّب كل المميزات الأول، ولو عجبك فعّله.</p>
+      </div>
+      <div class="price-wrap">
+        <div class="plan">
+          <h3>التجربة</h3>
+          <div class="amount">ببلاش</div>
+          <p class="sub">14 يوم بكل المميزات</p>
+          <ul class="ticks">
+            <li>كل الأقسام مفتوحة من غير حدود</li>
+            <li>من غير بطاقة دفع</li>
+            <li>بياناتك بتفضل لما تشتري النسخة الكاملة</li>
+          </ul>
+          <a class="btn btn-ghost" href="#top">نزّل التطبيق</a>
+        </div>
+        <div class="plan main">
+          <h3>النسخة الكاملة</h3>
+          <div class="amount">2,500 <small>جنيه</small></div>
+          <p class="sub">مرة واحدة، مش كل شهر. تشتريها من جوه التطبيق.</p>
+          <ul class="ticks">
+            <li>كل المميزات على موبايل المحل</li>
+            <li>مفيش اشتراك شهري ولا سنوي</li>
+            <li>الدفع آمن عن طريق Google Play أو App Store</li>
+            <li>دعم على واتساب</li>
+          </ul>
+          <a class="btn btn-light" href="https://wa.me/201036861414?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AF%D9%8F%D8%B1%D8%AC%D9%83"><svg><use href="#i-wa"/></svg>عندك سؤال؟ كلّمنا</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">أسئلة</span>
+        <h2>أسئلة بتتسأل كتير</h2>
+      </div>
+      <div class="faq">
+        <details><summary>محتاج إنترنت عشان أشتغل؟</summary><p>لأ. البيع والفواتير والحسابات كلها شغالة من غير نت. التطبيق محتاج نت أول مرة، وبعدها مرة في الأسبوع على الأقل عشان يتأكد من التفعيل.</p></details>
+        <details><summary>لو الموبايل ضاع أو باظ، البيانات هتروح؟</summary><p>التطبيق بيعمل نسخة احتياطية كل يوم على الموبايل، وبيفكّرك تبعت نسخة لنفسك على واتساب. من النسخة دي تسترجع كل بياناتك على أي موبايل جديد.</p></details>
+        <details><summary>بياناتي بتروح فين؟ حد بيشوفها؟</summary><p>الفواتير والعملاء والأسعار والأرباح بتفضل على موبايلك بس، ومش بتتبعت لنا. اللي بيوصلنا للتفعيل بس: كود الموبايل، واسم المحل، ونوع الموبايل، ونسخة التطبيق. التفاصيل في <a href="privacy.html">سياسة الخصوصية</a>.</p></details>
+        <details><summary>بيشتغل على أي موبايل؟</summary><p>على موبايلات أندرويد 7 أو أحدث من Google Play، وعلى الآيفون من App Store.</p></details>
+        <details><summary>بيطبع فواتير؟</summary><p>أيوه، على أندرويد بيطبع على الطابعات الحرارية اللي بالبلوتوث العادي وبتفهم أوامر ESC/POS، مقاس 58 أو 80 مم. وفي أي موبايل تقدر تبعت الفاتورة PDF على واتساب. قبل ما تشتري طابعة ابعتلنا اسمها ونقولك هتشتغل ولا لأ.</p></details>
+        <details><summary>ينفع البائع يستخدم التطبيق؟</summary><p>أيوه. بتعمل للبائع رقم سري لوحده، وهو بيشوف البيع والمخزن والعملاء بس، من غير التكلفة والأرباح والمشتريات والمصروفات.</p></details>
+        <details><summary>بعد التجربة أشتري إزاي؟</summary><p>من جوه التطبيق، بضغطة على «اشتري النسخة الكاملة». الدفع بيتم عن طريق Google Play أو App Store بالطريقة اللي إنت مسجّلها عندهم، وبياناتك كلها بتفضل زي ما هي.</p></details>
+        <details><summary>ينفع على أكتر من موبايل أو أكتر من فرع؟</summary><p>دلوقتي التطبيق بيشتغل على موبايل واحد في المحل، والبيانات عليه هو.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <div class="box">
+        <h2>جاهز تعرف محلك بيكسب كام بجد؟</h2>
+        <p>نزّل دُرجك وجرّبه 14 يوم ببلاش، ولو ما عجبكش ما تدفعش حاجة.</p>
+        <div class="stores center">
+            <span class="store" title="قريباً"><svg><use href="#i-play"/></svg><span><small>قريباً على</small><b>Google Play</b></span></span>
+            <span class="store" title="قريباً"><svg><use href="#i-apple"/></svg><span><small>قريباً على</small><b>App Store</b></span></span>
+          </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="icon.png" alt="">دُرجك</a>
+    <div class="links">
+      <a href="https://wa.me/201036861414">واتساب: <span class="ltr">01036861414</span></a>
+      <a href="mailto:dorgak.support@gmail.com" class="ltr">dorgak.support@gmail.com</a>
       <a href="privacy.html">سياسة الخصوصية</a>
     </div>
-  </nav>
-  <main class="wrap">
-    <p>دُرجك تطبيق أندرويد لإدارة المحل: بقالة، ملابس، موبايلات، قطع غيار، أدوات منزلية، أو أي محل تاني. بتبيع وتسجّل بضاعتك وتعرف مكسبك وفلوس الدُرج، والبيانات كلها على موبايلك ومش محتاج إنترنت وإنت شغال.</p>
+    <div>© 2026 دُرجك</div>
+  </div>
+</footer>
 
-    <h2>بيعمل إيه؟</h2>
-    <ul class="grid">
-      <li><b>البيع</b>فاتورة في ثواني بالباركود أو بالاسم، كاش أو آجل، بالقطعة أو بالكرتونة أو بالوزن.</li>
-      <li><b>المخزون</b>الكميات بتتظبط لوحدها، وبينبّهك على النواقص والصلاحية.</li>
-      <li><b>العملاء والموردين</b>مين عليه فلوس ومين ليه، وكشف حساب لكل واحد.</li>
-      <li><b>الخزينة</b>فلوس الدُرج، وكاش وإنستاباي ومحافظ، وتقفيل اليوم بالعجز والزيادة.</li>
-      <li><b>التقارير</b>المبيعات والمكسب والمصروفات، وتصدير PDF وExcel.</li>
-      <li><b>الفاتورة</b>تتطبع على طابعة بلوتوث أو تتبعت للعميل على واتساب.</li>
-    </ul>
+<a class="wa-float" href="https://wa.me/201036861414?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AF%D9%8F%D8%B1%D8%AC%D9%83" aria-label="كلّمنا على واتساب"><svg><use href="#i-wa"/></svg></a>
 
-    <h2>بياناتك في أمان</h2>
-    <p>المبيعات والعملاء والأرباح بتفضل على موبايلك بس، ومش بتتبعت لنا. وتقدر تاخد نسخة احتياطية وتحفظها على Google Drive أو واتساب. اقرا <a href="privacy.html">سياسة الخصوصية</a>.</p>
-
-    <h2>كلّمنا</h2>
-    <p class="contact">
-      إيميل: <a class="ltr" href="mailto:dorgak.support@gmail.com">dorgak.support@gmail.com</a><br>
-      واتساب أو تليفون: <a class="ltr" href="https://wa.me/201004077434">01004077434</a>
-    </p>
-  </main>
-  <footer>
-    <div class="wrap">© دُرجك</div>
-  </footer>
 </body>
 </html>
